@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculate Tax 💸</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tax Calculator 💰</h1>
+        <form method="post">
+            <input type="text" name="income" placeholder="Income 💵" required><br>
+            <select name="country" required>
+                <option value="">Select Country 🌍</option>
+                <option value="India">India 🇮🇳</option>
+                <option value="USA">USA 🇺🇸</option>
+                <option value="UK">UK 🇬🇧</option>
+                <option value="Australia">Australia 🇦🇺</option>
+            </select><br>
+            <button type="submit">Calculate ✅</button>
+        </form>
+        {% if tax %}
+            <div class="info-box">
+                <h2>Calculated Tax: {{ tax }} 💸</h2>
+            </div>
+        {% endif %}
+        <a href="/dashboard">Back 🔙</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tax Calculator</title>
+</head>
+<body>
+    <h1>Simple Tax Calculator</h1>
+
+    <form action="/calculate" method="post">
+        <label for="income">Income:</label>
+        <input type="text" name="income" id="income" required><br><br>
+
+        <label for="tax_rate">Tax Rate (%):</label>
+        <input type="text" name="tax_rate" id="tax_rate" required><br><br>
+
+        <button type="submit">Calculate Tax</button>
+    </form>
+
+    {% if tax is not none %}
+        <h2>Calculated Tax: {{ tax }}</h2>
+    {% endif %}
+</body>
+</html>

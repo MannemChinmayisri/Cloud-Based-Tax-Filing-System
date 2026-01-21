@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pay Tax 💳</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pay Your Tax 💳</h1>
+
+        <div class="info-box">
+            <p>Amount: {{ tax }} 💸</p>
+            <p>Country: {{ country }} 🌍</p>
+        </div>
+
+        <form method="post" action="/confirm_payment">
+            <button type="submit">Confirm Payment ✅</button>
+        </form>
+        <a href="/dashboard">Cancel 🔙</a>
+    </div>
+</body>
+</html>
